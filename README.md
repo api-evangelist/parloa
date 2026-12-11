@@ -112,24 +112,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.parloa.com/)
 - [Documentation](https://docs.parloa.com/)
+- [Pricing](https://www.parloa.com/platform/pricing/)
 - [Support](https://www.parloa.com/contact/)
 - [Changelog](https://docs.amp.parloa.com/getting-started/release-notes)
 - [Blog](https://www.parloa.com/resources/blog/)
-- [Terms of service](https://www.parloa.com/terms-and-conditions/)
+- [Compliance](https://trust.parloa.com/)
+- [Terms of service](https://www.parloa.com/terms-policies/)
 - [Privacy policy](https://www.parloa.com/privacy-policy/)
+- [Status](https://status.parloa.com/access/login)
 
 ## API Evangelist rating
 
-**Kin Score 11.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 13.2 |
+| Access clarity | 14.9 |
 
 **Agent readiness 0.6** — human-only
 
@@ -154,8 +157,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.0** — AI & Biometrics
+**Regulatory alignment 4.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/parloa/](https://apis.io/providers/parloa/).
 
