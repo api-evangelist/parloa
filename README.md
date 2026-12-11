@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Parloa is an enterprise conversational AI platform for contact centers that automates voice and chat customer interactions across industries including financial services, utilities, eCommerce, healthcare, media, and IT. The Parloa Agent Management Platform (AMP) supports designing, testing, scaling, optimizing, and securing AI agents that integrate with CCaaS, telephony, CRM, and ERP systems. Parloa is a sales-led enterprise product and developer access to its REST APIs and integration tooling is provided through customer and partner accounts rather than a fully public developer portal.
+Parloa is the AI agent management platform for enterprise customer experience, enabling voice and chat AI agents that automate and personalize interactions across financial services, utilities, eCommerce, healthcare, media, and IT. The platform supports designing, testing, scaling, optimizing, and securing agents, integrates with CCaaS, telephony, CRM, and ERP systems, and offers REST APIs and integration tooling through customer and partner accounts.
 
 **Areas:** Agents · Artificial Intelligence · Call Center · CCaaS · Contact Center · Conversational AI · Customer Experience · Generative AI · Telephony · Voice
 
@@ -72,14 +72,21 @@ Parloa is an enterprise conversational AI platform for contact centers that auto
 
 Everything profiled for Parloa is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/parloa/](https://apis.io/providers/parloa/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
 - [Parloa Agent Management Platform (AMP)](https://apis.io/apis/parloa/parloa-agent-management-platform/) — The Parloa Agent Management Platform (AMP) is the primary product surface for designing, testing, scaling, optimizing, and securing AI voice and chat agents…
 - [Parloa Custom REST Services Integration](https://apis.io/apis/parloa/parloa-custom-rest-services/) — Parloa AMP can be extended with custom services exposed over REST that the AI agent calls during a conversation to retrieve customer data from CRM systems,…
+- [Parloa API](https://apis.io/apis/parloa/parloa-api/) — Parloa API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Parloa API Rules](https://apis.io/rules/parloa/parloa-rules/)
 
 #### Security (2)
 
@@ -119,6 +126,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Compliance](https://trust.parloa.com/)
 - [Terms of service](https://www.parloa.com/terms-policies/)
 - [Privacy policy](https://www.parloa.com/privacy-policy/)
+- [GitHub](https://github.com/parloa)
 - [Status](https://status.parloa.com/access/login)
 
 ## API Evangelist rating
